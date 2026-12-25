@@ -1,0 +1,15 @@
+{
+  "name": "Sanaa AJRYF",
+  "short_name": "Sanaa",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#131a22",
+  "theme_color": "#131a22",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}
